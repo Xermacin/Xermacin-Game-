@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "blockspiel",
+  "version": "1.0.0",
+  "name": "Blockspiel",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.blockspiel.Blockspiel"],
+    "client": ["de.blockspiel.BlockspielClient"]
+  },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
